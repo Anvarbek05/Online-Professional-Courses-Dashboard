@@ -1,0 +1,25 @@
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Local database backups
+*.backup
+*.dump
+
+# Local datasets
+data/*.csv
+data/*.xlsx
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
