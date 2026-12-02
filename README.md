@@ -7,10 +7,7 @@ An interactive **Power BI Dashboard** designed to analyze student enrollments, c
 The project focuses on transforming educational data into meaningful insights through data modeling, DAX calculations, and interactive visualizations.
 
 ## 📸 Dashboard Preview
-
-**Dashboard screenshot:** Not uploaded yet. The preview will be displayed here once an actual Power BI screenshot is added to `images/dashboard.png`.
-
-[View project repository](https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard)
+<img width="1647" height="955" alt="Neon Online Courses Dashboard" src="https://github.com/user-attachments/assets/1bdd5b0b-3788-4d58-b6a4-c84cc3cc95af" />#
 
 ## 🎯 Project Objectives
 
