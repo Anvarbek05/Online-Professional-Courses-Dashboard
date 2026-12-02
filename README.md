@@ -8,9 +8,9 @@ The project focuses on transforming educational data into meaningful insights th
 
 ## 📸 Dashboard Preview
 
-![Power BI Dashboard](images/dashboard.png)
+**Dashboard screenshot:** Not uploaded yet. The preview will be displayed here once an actual Power BI screenshot is added to `images/dashboard.png`.
 
-*Dashboard screenshot — filtered view of the dataset.*
+[View project repository](https://github.com/Anvarbek05/Online-Professional-Courses-Dashboard)
 
 ## 🎯 Project Objectives
 
